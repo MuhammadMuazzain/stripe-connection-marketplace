@@ -7,6 +7,9 @@ class Home extends React.Component {
   render() {
     return (
       <Layout
+        // isAuthenticated={this.props.isAuthenticated}
+        // userProfile={this.props.userProfile}
+        // title="Welcome"
         isAuthenticated={this.props.isAuthenticated}
         userProfile={this.props.userProfile}
         title="Welcome"

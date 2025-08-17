@@ -1,10 +1,6 @@
-> <img src="https://stripe.dev/images/badges/archived.png" width="250">
->
-> This project is inactive and is no longer being maintained.
-
 # Global Marketplace using Stripe Connect
 
-This sample shows how to build a home-rental themed marketplace using [Stripe Payments](http://stripe.com/payments) and [Stripe Connect](https://stripe.com/connect) where customers can sign up and become renters (buyer) and owners (seller) of the marketplace.
+This repo shows how to build a home-rental themed marketplace using [Stripe Payments](http://stripe.com/payments) and [Stripe Connect](https://stripe.com/connect) where customers can sign up and become renters (buyer) and owners (seller) of the marketplace.
 
 Below the surface the marketplacegeneric with the notion of `buyers`, `sellers` and `transactions` for sold goods and the basic workflows are provided showcase how to use Payments and Connect together.
 
@@ -29,8 +25,6 @@ The marketplace is implemented as as full-stack application powered by [Next.js]
 
 The app renders its React components as both the server and client-side using [isomorphic rendering](https://matwrites.com/universal-react-apps-start-with-next-js/).
 
-![](https://matwrites.com/wp-content/uploads/2017/06/Isomorphic-web-apps.png)
-
 ### Technical features
 
 - Authentication system using [JWT tokens](https://jwt.io/) with login and signup pages.
@@ -49,7 +43,7 @@ Don't worry, just follow the steps in this guide.
 **1. Clone and configure the sample**
 
 ```
-git clone git@github.com:stripe/stripe-demo-connect-kavholm-marketplace.git
+git clone https://github.com/MuhammadMuazzain/stripe-demo-connect-kavholm-marketplace.git
 ```
 
 **2. Configure Stripe**
@@ -99,19 +93,3 @@ The URI this app users is [http://localhost:3000/stripe/callback](http://localho
 Q: Why did you pick these frameworks?
 
 A: We chose the most minimal framework to convey the key Stripe calls and concepts you need to understand. These demos are meant as an educational tool that helps you roadmap how to integrate Stripe within your own system independent of the framework.
-
-## Get support
-
-If you found a bug or want to suggest a new [feature/use case/sample], please [file an issue](../../issues).
-
-If you have questions, comments, or need help with code, we're here to help:
-- on [Discord](https://stripe.com/go/developer-chat)
-- on Twitter at [@StripeDev](https://twitter.com/StripeDev)
-- on Stack Overflow at the [stripe-payments](https://stackoverflow.com/tags/stripe-payments/info) tag
-- by [email](mailto:support+github@stripe.com)
-
-Sign up to [stay updated with developer news](https://go.stripe.global/dev-digest).
-
-## Author(s)
-
-[@auchenberg-stripe](https://twitter.com/auchenberg)
